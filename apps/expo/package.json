@@ -19,7 +19,7 @@
     "@clubedge/auth-supabase": "workspace:*",
     "@clubedge/contract": "workspace:*",
     "@expo-google-fonts/inter": "^0.4.2",
-    "better-auth": "^1.7.13",
+    "better-auth": "^1.7.16",
     "expo": "~58.0.25",
     "expo-application": "~58.1.2",
     "expo-blur": "~58.0.6",
